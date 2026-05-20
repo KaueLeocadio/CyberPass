@@ -1,0 +1,5 @@
+{
+  "name": "CyberPass_",
+  "description": "Analisador de entropia e gerador de senhas com foco em segurança e aleatoriedade robusta.",
+  "requestFramePermissions": []
+}
